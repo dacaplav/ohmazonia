@@ -1,0 +1,1060 @@
+{
+ "es": {
+  "SP": {
+   "pirana": {
+    "n": "Piraña roja",
+    "c": "#FF4A3D",
+    "d": "Nada en banco, a la deriva. Fácil de rodear.",
+    "from": 1
+   },
+   "raya": {
+    "n": "Raya de río",
+    "c": "#F4E7B5",
+    "d": "Enterrada en la arena, no se mueve. Su aguijón pica: rodéala sin rozarla.",
+    "from": 1
+   },
+   "cangrejo": {
+    "n": "Cangrejo de río",
+    "c": "#FF9A3D",
+    "d": "Solo anda de lado, de orilla a orilla.",
+    "from": 2
+   },
+   "payara": {
+    "n": "Payara",
+    "c": "#BFE3F5",
+    "d": "El pez vampiro. Te persigue con sus colmillos.",
+    "from": 6
+   },
+   "candiru": {
+    "n": "Candirú",
+    "c": "#FFB3C7",
+    "d": "Diminuto y rapidísimo. Da un acelerón y se para a descansar: ahí lo tienes.",
+    "from": 11
+   },
+   "tucunare": {
+    "n": "Tucunaré",
+    "c": "#FFD23F",
+    "d": "Cazador veloz: si te ve en línea recta, acelera.",
+    "from": 12
+   },
+   "arawana": {
+    "n": "Arawana",
+    "c": "#D9E6F0",
+    "d": "Salta: mientras está en el aire no se puede rodear y cruza por encima de tu cuerpo.",
+    "from": 16
+   },
+   "matamata": {
+    "n": "Matamatá",
+    "c": "#B89A5E",
+    "d": "Tortuga acorazada: hacen falta 2 circuitos para capturarla.",
+    "from": 21
+   },
+   "pezgato": {
+    "n": "Pez gato",
+    "c": "#9AA7A0",
+    "d": "Se entierra en el fondo y reaparece en otra casilla.",
+    "from": 26
+   },
+   "hoja": {
+    "n": "Pez hoja",
+    "c": "#D9923A",
+    "d": "Parece una hoja muerta. Si te acercas, abre la boca y ataca.",
+    "from": 31
+   },
+   "cuchillo": {
+    "n": "Pez cuchillo",
+    "c": "#B9A5FF",
+    "d": "Eléctrico como tú: carga un pulso y, si te pilla a 2 casillas, pierdes cola.",
+    "from": 32
+   },
+   "negra": {
+    "n": "Piraña negra",
+    "c": "#FF5A4A",
+    "d": "No busca tu cabeza: te arranca la cola a mordiscos y huye.",
+    "from": 36
+   },
+   "pleco": {
+    "n": "Pleco",
+    "c": "#C79A5A",
+    "d": "Acorazado y pegado a los troncos. Solo cae cuando se suelta.",
+    "from": 37
+   },
+   "globo": {
+    "n": "Pez globo",
+    "c": "#FFD23F",
+    "d": "Tiembla y se hincha hasta ocupar 9 casillas. Rodéalo desde lejos.",
+    "from": 41
+   },
+   "cuatro": {
+    "n": "Cuatro ojos",
+    "c": "#8FD6D0",
+    "d": "Ve por encima y por debajo del agua: huye de ti. Acorrálalo cuando se cansa.",
+    "from": 42
+   },
+   "boss": {
+    "n": "Jefe",
+    "c": "#FFF27A",
+    "d": "",
+    "from": 99
+   },
+   "caiman": {
+    "n": "Caimán",
+    "c": "#9BCB55",
+    "d": "Acecha quieto y embiste en línea recta.",
+    "from": 7
+   }
+  },
+  "PL": {
+   "0": {
+    "n": "Río Xingu",
+    "s": "Rápidos entre rocas",
+    "top": "#0F4A44",
+    "mid": "#07302C",
+    "bot": "#031512"
+   },
+   "1": {
+    "n": "Río Tapajós",
+    "s": "Igapó, el bosque inundado",
+    "top": "#3A2410",
+    "mid": "#1F1407",
+    "bot": "#0A0703"
+   },
+   "2": {
+    "n": "Boca del Iriri",
+    "s": "De noche, donde cazan en grupo",
+    "top": "#0C1E3A",
+    "mid": "#061226",
+    "bot": "#02060F"
+   },
+   "3": {
+    "n": "Saltos del Teles Pires",
+    "s": "Cascadas y espuma",
+    "top": "#1D5566",
+    "mid": "#0B3140",
+    "bot": "#03141B"
+   },
+   "4": {
+    "n": "Río Araguaia",
+    "s": "Playas de arena y agua clara",
+    "top": "#4A8A6E",
+    "mid": "#1D4A3A",
+    "bot": "#0A1C15"
+   },
+   "5": {
+    "n": "Río Tocantins",
+    "s": "Cañones y corriente fuerte",
+    "top": "#36606C",
+    "mid": "#142C36",
+    "bot": "#040C10"
+   },
+   "6": {
+    "n": "Río Negro",
+    "s": "Selva inundada, agua como el té",
+    "top": "#3A2412",
+    "mid": "#1E0E06",
+    "bot": "#0A0402"
+   },
+   "7": {
+    "n": "Río Madeira",
+    "s": "Tormenta, barro y troncos",
+    "top": "#5E4A38",
+    "mid": "#4A3018",
+    "bot": "#1E1008"
+   },
+   "8": {
+    "n": "Boca del Amazonas",
+    "s": "Manglar y mar: cuidado con la pororoca",
+    "top": "#3A2A66",
+    "mid": "#4E2C58",
+    "bot": "#130C26"
+   }
+  },
+  "BOSS": {
+   "0": {
+    "k": "nutria",
+    "n": "Nutria gigante",
+    "c": "#C98B55",
+    "hp": 4,
+    "d": "Coge carrerilla y te persigue en zigzag. Luego se cansa: es tu momento."
+   },
+   "1": {
+    "k": "anaconda",
+    "n": "Anaconda verde",
+    "c": "#7FBF4A",
+    "hp": 4,
+    "d": "Nada a tu alrededor y cierra el aro: sal antes de que apriete. Al tocarla deja crías."
+   },
+   "2": {
+    "k": "banco",
+    "n": "Banco de pirañas",
+    "c": "#FF4A3D",
+    "hp": 5,
+    "d": "Cruza el río entero en estampida por el carril en el que nadas. Suelta pirañas."
+   },
+   "3": {
+    "k": "caimann",
+    "n": "Caimán negro",
+    "c": "#7E9A6A",
+    "hp": 6,
+    "d": "Te apunta y embiste hasta la orilla, el doble de rápido que tú. Al chocar queda aturdido."
+   },
+   "4": {
+    "k": "arapaima",
+    "n": "Pirarucú",
+    "c": "#E0543A",
+    "hp": 6,
+    "d": "Se hunde y salta donde vas a estar. Rodéalo cuando esté arriba."
+   },
+   "5": {
+    "k": "piraiba",
+    "n": "Piraíba",
+    "c": "#AFC2C8",
+    "hp": 7,
+    "d": "Abre la boca y se traga todo lo que tiene delante. Ponte a su espalda."
+   },
+   "6": {
+    "k": "boto",
+    "n": "Boto",
+    "c": "#FF9DBB",
+    "hp": 10,
+    "d": "Te localiza con su sonar, salta y cae donde estabas."
+   },
+   "7": {
+    "k": "jaguar",
+    "n": "Jaguar",
+    "c": "#FFB03A",
+    "hp": 12,
+    "d": "Acecha en la orilla y se lanza. Rodéalo cuando esté en el agua."
+   },
+   "8": {
+    "k": "tiburon",
+    "n": "Tiburón toro",
+    "c": "#9FC0D8",
+    "hp": 9,
+    "d": "Encadena embestidas y vuelve a apuntarte tras cada una. Herido, da una más."
+   }
+  },
+  "EELS": {
+   "voltai": {
+    "n": "Voltai",
+    "sp": "E. voltai",
+    "c": "#3DF2FF",
+    "t": "La nuestra: la descarga más potente. Tu onda eléctrica y tu campo magnético llegan 1 casilla más lejos.",
+    "len": 10
+   },
+   "electricus": {
+    "n": "Eléctrica",
+    "sp": "E. electricus",
+    "c": "#FF9A3D",
+    "t": "La clásica del norte amazónico. Más dura: aguanta el toque de un bicho en cada oleada.",
+    "len": 10,
+    "paid": 1
+   },
+   "varii": {
+    "n": "Varii",
+    "sp": "E. varii",
+    "c": "#C6F27A",
+    "t": "La de las llanuras inundadas. Más rápida y más corta; cada tetra la alarga 1 más.",
+    "len": 7,
+    "paid": 1
+   }
+  },
+  "DIFF": {
+   "tranquilo": {
+    "n": "Tranquilo",
+    "t": "Más lento, las orillas solo te hacen girar y aguantas el toque de un bicho en cada oleada. Puntos ×0,5.",
+    "c": "#7CFFB2",
+    "m": 0.5
+   },
+   "normal": {
+    "n": "Normal",
+    "t": "La corriente tal y como es. Si chocas con la orilla giras solo, pero pierdes un trozo de cola.",
+    "c": "#3DF2FF",
+    "m": 1
+   },
+   "voltaje": {
+    "n": "Voltaje",
+    "t": "Más rápido, bichos más ágiles y las orillas matan. Puntos ×2.",
+    "c": "#FFE14A",
+    "m": 2,
+    "paid": 1
+   }
+  },
+  "RN": {
+   "0": {
+    "n": "Común",
+    "c": "#9FB7C4"
+   },
+   "1": {
+    "n": "Rara",
+    "c": "#5AA8FF"
+   },
+   "2": {
+    "n": "Legendaria",
+    "c": "#FFC94A"
+   }
+  },
+  "NEWS": [
+   [
+    "pirana",
+    "cangrejo"
+   ],
+   [
+    "payara",
+    "caiman"
+   ],
+   [
+    "candiru",
+    "tucunare"
+   ],
+   [
+    "arawana"
+   ],
+   [
+    "matamata"
+   ],
+   [
+    "pezgato"
+   ],
+   [
+    "hoja",
+    "cuchillo"
+   ],
+   [
+    "negra",
+    "pleco"
+   ],
+   [
+    "globo",
+    "cuatro"
+   ]
+  ],
+  "ICON": {
+   "aire": "<circle cx=\"8\" cy=\"12\" r=\"5.2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\"/><circle cx=\"15\" cy=\"6\" r=\"2.8\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\"/><path d=\"M5.6 11a2.6 2.6 0 0 1 2-2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>",
+   "onda": "<circle cx=\"10\" cy=\"10\" r=\"2.5\" fill=\"C\"/><path d=\"M10 3l1.5 3-3 1 3 2-3 1 3 2-3 1 1.5 4\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\" transform=\"rotate(90 10 10)\"/><circle cx=\"10\" cy=\"10\" r=\"8\" fill=\"none\" stroke=\"C\" stroke-width=\"1.4\" stroke-dasharray=\"2 2\"/>",
+   "hielo": "<path d=\"M10 2v16M3 6l14 8M17 6L3 14\" stroke=\"C\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>",
+   "iman": "<path d=\"M5 4v6a5 5 0 0 0 10 0V4\" fill=\"none\" stroke=\"C\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+   "rebote": "<path d=\"M3 15V5h8\" fill=\"none\" stroke=\"C\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M9 2l4 3-4 3\" fill=\"none\" stroke=\"C\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M15 9v8\" stroke=\"C\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+   "escudo": "<path d=\"M10 2l6 3v5c0 4-3 6-6 8-3-2-6-4-6-8V5z\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\"/><path d=\"M11 6l-3 4h4l-3 4\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\"/>",
+   "cadena": "<circle cx=\"4\" cy=\"5\" r=\"2\" fill=\"C\"/><circle cx=\"16\" cy=\"9\" r=\"2\" fill=\"C\"/><circle cx=\"7\" cy=\"16\" r=\"2\" fill=\"C\"/><path d=\"M5 6l3 2-1 1 7 0M15 11l-3 2 1 1-5 2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.4\"/>",
+   "cerrojo": "<rect x=\"3\" y=\"3\" width=\"14\" height=\"14\" rx=\"2\" fill=\"none\" stroke=\"C\" stroke-width=\"2\"/><path d=\"M11 5l-3 5h4l-3 5\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>",
+   "electro": "<circle cx=\"10\" cy=\"10\" r=\"2.5\" fill=\"C\"/><path d=\"M4 6a8 8 0 0 0 0 8M16 6a8 8 0 0 1 0 8M7 8a4 4 0 0 0 0 4M13 8a4 4 0 0 1 0 4\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>",
+   "cola": "<path d=\"M3 14c3-6 5 2 8-3s4-5 6-4\" fill=\"none\" stroke=\"C\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M14 4l3 3-3 2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\"/>",
+   "sachs": "<path d=\"M2 10h3l2-4 3 8 2-4h6\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+   "sobrecarga": "<path d=\"M4 8a4 4 0 0 1 4-4 5 5 0 0 1 9 2 3 3 0 0 1-1 6H5a3 3 0 0 1-1-4z\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\"/><path d=\"M11 12l-2 3h3l-2 3\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\"/>",
+   "estela": "<path d=\"M2 6c4-4 6 4 9 1\" fill=\"none\" stroke=\"C\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M14 8l-4 5h4l-4 5\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M3 12h3M2 16h3M16 14h2\" stroke=\"C\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>",
+   "grupo": "<path d=\"M2 7c3-2 5 2 8 0M2 13c3-2 5 2 8 0M10 10c3-2 5 2 8 0\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>"
+  },
+  "UPS": {
+   "onda": {
+    "n": "Onda eléctrica",
+    "c": "#7DF9FF",
+    "r": 0,
+    "max": 3,
+    "need": [
+     3,
+     3,
+     3
+    ],
+    "d": [
+     "Un anillo eléctrico fulmina 1 bicho a 1 casilla o menos del lazo.",
+     "Un anillo eléctrico fulmina hasta 2 bichos a 2 casillas o menos del lazo.",
+     "Un anillo eléctrico fulmina hasta 3 bichos a 3 casillas o menos del lazo."
+    ]
+   },
+   "hielo": {
+    "n": "Corriente fría",
+    "c": "#CDEFFF",
+    "r": 0,
+    "max": 3,
+    "need": [
+     4,
+     4,
+     4
+    ],
+    "d": [
+     "Todos los bichos se quedan helados 1,6 s.",
+     "Todos los bichos se quedan helados 2,2 s.",
+     "Todos los bichos se quedan helados 2,8 s."
+    ]
+   },
+   "iman": {
+    "n": "Campo magnético",
+    "c": "#FFD9F2",
+    "r": 0,
+    "max": 3,
+    "need": null,
+    "d": [
+     "Siempre activo: cada lazo atrae y te come los pececillos a 3 casillas o menos.",
+     "Siempre activo: cada lazo atrae y te come los pececillos a 4 casillas o menos.",
+     "Siempre activo: cada lazo atrae y te come los pececillos a 5 casillas o menos."
+    ]
+   },
+   "rebote": {
+    "n": "Reflejo de orilla",
+    "c": "#7CFFB2",
+    "r": 1,
+    "max": 3,
+    "need": null,
+    "d": [
+     "Si vas a chocar contra la orilla o una esquina, giras solo en vez de morir. 1 vez por oleada.",
+     "Si vas a chocar contra la orilla o una esquina, giras solo en vez de morir. 2 veces por oleada.",
+     "Si vas a chocar contra la orilla o una esquina, giras solo en vez de morir. 3 veces por oleada."
+    ]
+   },
+   "escudo": {
+    "n": "Descarga defensiva",
+    "c": "#FF9A3D",
+    "r": 1,
+    "max": 2,
+    "need": null,
+    "d": [
+     "Si un bicho te toca la cabeza, lo electrocutas tú a él. 1 vez por oleada.",
+     "Si un bicho te toca la cabeza, lo electrocutas tú a él. 2 veces por oleada."
+    ]
+   },
+   "cadena": {
+    "n": "Rayo en cadena",
+    "c": "#B38CFF",
+    "r": 1,
+    "max": 2,
+    "need": [
+     3,
+     3
+    ],
+    "d": [
+     "Tu presa lanza un rayo que salta al bicho más cercano (hasta 3 casillas).",
+     "Tu presa lanza un rayo que salta a los 2 bichos más cercanos (hasta 3 casillas)."
+    ]
+   },
+   "cerrojo": {
+    "n": "Orillas cargadas",
+    "c": "#FFF27A",
+    "r": 2,
+    "max": 1,
+    "need": null,
+    "d": [
+     "Siempre activo: las orillas se electrifican y cuentan como tu cuerpo para cerrar lazos contra ellas."
+    ]
+   },
+   "electro": {
+    "n": "Electrorrecepción",
+    "c": "#9CFFDF",
+    "r": 1,
+    "max": 1,
+    "need": null,
+    "d": [
+     "Sientes los campos eléctricos: ves a los bichos sumergidos o en el aire y puedes atraparlos igual."
+    ]
+   },
+   "cola": {
+    "n": "Cola larga",
+    "c": "#6FE0FF",
+    "r": 0,
+    "max": 3,
+    "need": null,
+    "d": [
+     "Creces 4 al momento y cada tetra te alarga 4 en vez de 3. Más cola, lazos más grandes.",
+     "Creces 4 al momento y cada tetra te alarga 5 en vez de 3. Más cola, lazos más grandes.",
+     "Creces 4 al momento y cada tetra te alarga 6 en vez de 3. Más cola, lazos más grandes."
+    ]
+   },
+   "aire": {
+    "n": "Bocanada de aire",
+    "c": "#BFE9FF",
+    "r": 0,
+    "max": 3,
+    "need": null,
+    "d": [
+     "Siempre activo: aguantas la respiración un 20 % más en cada oleada.",
+     "Siempre activo: aguantas la respiración un 40 % más en cada oleada.",
+     "Siempre activo: aguantas la respiración un 60 % más en cada oleada."
+    ]
+   },
+   "sachs": {
+    "n": "Pulso de Sachs",
+    "c": "#C6F27A",
+    "r": 0,
+    "max": 2,
+    "need": null,
+    "d": [
+     "Tu órgano de Sachs emite pulsos débiles: los bichos a 2 casillas o menos de tu cabeza nadan a la mitad de velocidad.",
+     "Tu órgano de Sachs emite pulsos débiles: los bichos a 3 casillas o menos de tu cabeza nadan a la mitad de velocidad."
+    ]
+   },
+   "sobrecarga": {
+    "n": "Sobrecarga",
+    "c": "#FFE14A",
+    "r": 2,
+    "max": 2,
+    "need": [
+     8,
+     6
+    ],
+    "d": [
+     "Una tormenta fulmina a los 2 bichos más cercanos a tu cabeza.",
+     "Una tormenta fulmina a los 2 bichos más cercanos a tu cabeza."
+    ]
+   },
+   "estela": {
+    "n": "Estela cargada",
+    "c": "#FFF27A",
+    "r": 1,
+    "max": 3,
+    "need": [
+     3,
+     3,
+     3
+    ],
+    "d": [
+     "La cola que sueltas al cerrar el lazo se queda electrificada 3,5 s y fulmina al primer bicho que la toque.",
+     "La cola que sueltas al cerrar el lazo se queda electrificada 5 s y fulmina hasta 2 bichos que la toquen.",
+     "La cola que sueltas al cerrar el lazo se queda electrificada 6,5 s y fulmina hasta 3 bichos que la toquen."
+    ]
+   },
+   "grupo": {
+    "n": "Caza en grupo",
+    "c": "#FF8AD8",
+    "r": 2,
+    "max": 2,
+    "need": [
+     6,
+     6
+    ],
+    "d": [
+     "Como las voltai del Iriri, cazas en manada: una compañera electrocuta a 1 bicho más, esté donde esté.",
+     "Como las voltai del Iriri, cazas en manada: una compañera electrocuta a 2 bichos más, estén donde estén."
+    ]
+   }
+  }
+ },
+ "en": {
+  "SP": {
+   "pirana": {
+    "n": "Red piranha",
+    "c": "#FF4A3D",
+    "d": "Drifts in shoals. Easy to circle.",
+    "from": 1
+   },
+   "raya": {
+    "n": "River stingray",
+    "c": "#F4E7B5",
+    "d": "Buried in the sand, it never moves. Its barb stings: circle it without touching it.",
+    "from": 1
+   },
+   "cangrejo": {
+    "n": "River crab",
+    "c": "#FF9A3D",
+    "d": "Only walks sideways, from bank to bank.",
+    "from": 2
+   },
+   "payara": {
+    "n": "Payara",
+    "c": "#BFE3F5",
+    "d": "The vampire fish. It chases you with its fangs.",
+    "from": 6
+   },
+   "candiru": {
+    "n": "Candiru",
+    "c": "#FFB3C7",
+    "d": "Tiny and lightning fast. It sprints, then stops to rest: that’s your chance.",
+    "from": 11
+   },
+   "tucunare": {
+    "n": "Peacock bass",
+    "c": "#FFD23F",
+    "d": "Fast hunter: if it sees you in a straight line, it speeds up.",
+    "from": 12
+   },
+   "arawana": {
+    "n": "Arowana",
+    "c": "#D9E6F0",
+    "d": "It leaps: while airborne it can’t be circled, and it crosses over your body.",
+    "from": 16
+   },
+   "matamata": {
+    "n": "Mata mata",
+    "c": "#B89A5E",
+    "d": "Armoured turtle: it takes 2 circuits to catch it.",
+    "from": 21
+   },
+   "pezgato": {
+    "n": "Catfish",
+    "c": "#9AA7A0",
+    "d": "Buries itself in the riverbed and reappears somewhere else.",
+    "from": 26
+   },
+   "hoja": {
+    "n": "Leaf fish",
+    "c": "#D9923A",
+    "d": "Looks like a dead leaf. Get close and it opens its mouth and strikes.",
+    "from": 31
+   },
+   "cuchillo": {
+    "n": "Knifefish",
+    "c": "#B9A5FF",
+    "d": "Electric like you: it charges a pulse, and within 2 squares it costs you tail.",
+    "from": 32
+   },
+   "negra": {
+    "n": "Black piranha",
+    "c": "#FF5A4A",
+    "d": "It’s not after your head: it bites off your tail and flees.",
+    "from": 36
+   },
+   "pleco": {
+    "n": "Pleco",
+    "c": "#C79A5A",
+    "d": "Armoured and stuck to the logs. It only falls once it lets go.",
+    "from": 37
+   },
+   "globo": {
+    "n": "Pufferfish",
+    "c": "#FFD23F",
+    "d": "It shivers and swells to fill 9 squares. Circle it from afar.",
+    "from": 41
+   },
+   "cuatro": {
+    "n": "Four-eyed fish",
+    "c": "#8FD6D0",
+    "d": "Sees above and below the water, and flees from you. Corner it when it tires.",
+    "from": 42
+   },
+   "boss": {
+    "n": "Boss",
+    "c": "#FFF27A",
+    "d": "",
+    "from": 99
+   },
+   "caiman": {
+    "n": "Caiman",
+    "c": "#9BCB55",
+    "d": "Lurks still, then charges in a straight line.",
+    "from": 7
+   }
+  },
+  "PL": {
+   "0": {
+    "n": "Xingu River",
+    "s": "Rapids among rocks",
+    "top": "#0F4A44",
+    "mid": "#07302C",
+    "bot": "#031512"
+   },
+   "1": {
+    "n": "Tapajós River",
+    "s": "Igapó, the flooded forest",
+    "top": "#3A2410",
+    "mid": "#1F1407",
+    "bot": "#0A0703"
+   },
+   "2": {
+    "n": "Mouth of the Iriri",
+    "s": "By night, where they hunt in packs",
+    "top": "#0C1E3A",
+    "mid": "#061226",
+    "bot": "#02060F"
+   },
+   "3": {
+    "n": "Teles Pires Falls",
+    "s": "Waterfalls and foam",
+    "top": "#1D5566",
+    "mid": "#0B3140",
+    "bot": "#03141B"
+   },
+   "4": {
+    "n": "Araguaia River",
+    "s": "Sandy beaches and clear water",
+    "top": "#4A8A6E",
+    "mid": "#1D4A3A",
+    "bot": "#0A1C15"
+   },
+   "5": {
+    "n": "Tocantins River",
+    "s": "Canyons and strong current",
+    "top": "#36606C",
+    "mid": "#142C36",
+    "bot": "#040C10"
+   },
+   "6": {
+    "n": "Rio Negro",
+    "s": "Flooded jungle, water like tea",
+    "top": "#3A2412",
+    "mid": "#1E0E06",
+    "bot": "#0A0402"
+   },
+   "7": {
+    "n": "Madeira River",
+    "s": "Storm, mud and logs",
+    "top": "#5E4A38",
+    "mid": "#4A3018",
+    "bot": "#1E1008"
+   },
+   "8": {
+    "n": "Mouth of the Amazon",
+    "s": "Mangroves and sea: mind the pororoca",
+    "top": "#3A2A66",
+    "mid": "#4E2C58",
+    "bot": "#130C26"
+   }
+  },
+  "BOSS": {
+   "0": {
+    "k": "nutria",
+    "n": "Giant otter",
+    "c": "#C98B55",
+    "hp": 4,
+    "d": "It winds up and chases you in zigzags. Then it tires: that’s your moment."
+   },
+   "1": {
+    "k": "anaconda",
+    "n": "Green anaconda",
+    "c": "#7FBF4A",
+    "hp": 4,
+    "d": "It swims around you and closes the ring: get out before it squeezes. When hit, it leaves young."
+   },
+   "2": {
+    "k": "banco",
+    "n": "Piranha shoal",
+    "c": "#FF4A3D",
+    "hp": 5,
+    "d": "It stampedes across the whole river along the lane you swim in. It drops piranhas."
+   },
+   "3": {
+    "k": "caimann",
+    "n": "Black caiman",
+    "c": "#7E9A6A",
+    "hp": 6,
+    "d": "It aims and charges to the bank, twice as fast as you. The crash leaves it stunned."
+   },
+   "4": {
+    "k": "arapaima",
+    "n": "Arapaima",
+    "c": "#E0543A",
+    "hp": 6,
+    "d": "It sinks and leaps where you are about to be. Circle it while it is up."
+   },
+   "5": {
+    "k": "piraiba",
+    "n": "Piraiba",
+    "c": "#AFC2C8",
+    "hp": 7,
+    "d": "It opens its mouth and swallows everything in front of it. Get behind it."
+   },
+   "6": {
+    "k": "boto",
+    "n": "Boto",
+    "c": "#FF9DBB",
+    "hp": 10,
+    "d": "Finds you with sonar, leaps and lands where you were."
+   },
+   "7": {
+    "k": "jaguar",
+    "n": "Jaguar",
+    "c": "#FFB03A",
+    "hp": 12,
+    "d": "Stalks the bank, then pounces. Circle it while it’s in the water."
+   },
+   "8": {
+    "k": "tiburon",
+    "n": "Bull shark",
+    "c": "#9FC0D8",
+    "hp": 9,
+    "d": "It chains charges and aims again after each one. Wounded, it adds another."
+   }
+  },
+  "EELS": {
+   "voltai": {
+    "n": "Voltai",
+    "sp": "E. voltai",
+    "c": "#3DF2FF",
+    "t": "Our own: the most powerful discharge. Your electric wave and magnetic field reach 1 square further.",
+    "len": 10
+   },
+   "electricus": {
+    "n": "Electric",
+    "sp": "E. electricus",
+    "c": "#FF9A3D",
+    "t": "The classic from the northern Amazon. Tougher: it survives one creature’s touch per wave.",
+    "len": 10,
+    "paid": 1
+   },
+   "varii": {
+    "n": "Varii",
+    "sp": "E. varii",
+    "c": "#C6F27A",
+    "t": "The one from the floodplains. Faster and shorter; each tetra makes it 1 longer.",
+    "len": 7,
+    "paid": 1
+   }
+  },
+  "DIFF": {
+   "tranquilo": {
+    "n": "Relaxed",
+    "t": "Slower, the banks only turn you around, and you survive one creature’s touch per wave. Points ×0.5.",
+    "c": "#7CFFB2",
+    "m": 0.5
+   },
+   "normal": {
+    "n": "Normal",
+    "t": "The current as it is. Hit the bank and you turn by yourself, but lose a piece of tail.",
+    "c": "#3DF2FF",
+    "m": 1
+   },
+   "voltaje": {
+    "n": "Voltage",
+    "t": "Faster, nimbler creatures, and the banks kill. Points ×2.",
+    "c": "#FFE14A",
+    "m": 2,
+    "paid": 1
+   }
+  },
+  "RN": {
+   "0": {
+    "n": "Common",
+    "c": "#9FB7C4"
+   },
+   "1": {
+    "n": "Rare",
+    "c": "#5AA8FF"
+   },
+   "2": {
+    "n": "Legendary",
+    "c": "#FFC94A"
+   }
+  },
+  "NEWS": [
+   [
+    "pirana",
+    "cangrejo"
+   ],
+   [
+    "payara",
+    "caiman"
+   ],
+   [
+    "candiru",
+    "tucunare"
+   ],
+   [
+    "arawana"
+   ],
+   [
+    "matamata"
+   ],
+   [
+    "pezgato"
+   ],
+   [
+    "hoja",
+    "cuchillo"
+   ],
+   [
+    "negra",
+    "pleco"
+   ],
+   [
+    "globo",
+    "cuatro"
+   ]
+  ],
+  "ICON": {
+   "aire": "<circle cx=\"8\" cy=\"12\" r=\"5.2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\"/><circle cx=\"15\" cy=\"6\" r=\"2.8\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\"/><path d=\"M5.6 11a2.6 2.6 0 0 1 2-2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>",
+   "onda": "<circle cx=\"10\" cy=\"10\" r=\"2.5\" fill=\"C\"/><path d=\"M10 3l1.5 3-3 1 3 2-3 1 3 2-3 1 1.5 4\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\" transform=\"rotate(90 10 10)\"/><circle cx=\"10\" cy=\"10\" r=\"8\" fill=\"none\" stroke=\"C\" stroke-width=\"1.4\" stroke-dasharray=\"2 2\"/>",
+   "hielo": "<path d=\"M10 2v16M3 6l14 8M17 6L3 14\" stroke=\"C\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>",
+   "iman": "<path d=\"M5 4v6a5 5 0 0 0 10 0V4\" fill=\"none\" stroke=\"C\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+   "rebote": "<path d=\"M3 15V5h8\" fill=\"none\" stroke=\"C\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M9 2l4 3-4 3\" fill=\"none\" stroke=\"C\" stroke-width=\"2\" stroke-linejoin=\"round\"/><path d=\"M15 9v8\" stroke=\"C\" stroke-width=\"2\" stroke-linecap=\"round\"/>",
+   "escudo": "<path d=\"M10 2l6 3v5c0 4-3 6-6 8-3-2-6-4-6-8V5z\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\"/><path d=\"M11 6l-3 4h4l-3 4\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\"/>",
+   "cadena": "<circle cx=\"4\" cy=\"5\" r=\"2\" fill=\"C\"/><circle cx=\"16\" cy=\"9\" r=\"2\" fill=\"C\"/><circle cx=\"7\" cy=\"16\" r=\"2\" fill=\"C\"/><path d=\"M5 6l3 2-1 1 7 0M15 11l-3 2 1 1-5 2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.4\"/>",
+   "cerrojo": "<rect x=\"3\" y=\"3\" width=\"14\" height=\"14\" rx=\"2\" fill=\"none\" stroke=\"C\" stroke-width=\"2\"/><path d=\"M11 5l-3 5h4l-3 5\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/>",
+   "electro": "<circle cx=\"10\" cy=\"10\" r=\"2.5\" fill=\"C\"/><path d=\"M4 6a8 8 0 0 0 0 8M16 6a8 8 0 0 1 0 8M7 8a4 4 0 0 0 0 4M13 8a4 4 0 0 1 0 4\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\" stroke-linecap=\"round\"/>",
+   "cola": "<path d=\"M3 14c3-6 5 2 8-3s4-5 6-4\" fill=\"none\" stroke=\"C\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><path d=\"M14 4l3 3-3 2\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\"/>",
+   "sachs": "<path d=\"M2 10h3l2-4 3 8 2-4h6\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/>",
+   "sobrecarga": "<path d=\"M4 8a4 4 0 0 1 4-4 5 5 0 0 1 9 2 3 3 0 0 1-1 6H5a3 3 0 0 1-1-4z\" fill=\"none\" stroke=\"C\" stroke-width=\"1.5\"/><path d=\"M11 12l-2 3h3l-2 3\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\"/>",
+   "estela": "<path d=\"M2 6c4-4 6 4 9 1\" fill=\"none\" stroke=\"C\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><path d=\"M14 8l-4 5h4l-4 5\" fill=\"none\" stroke=\"C\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><path d=\"M3 12h3M2 16h3M16 14h2\" stroke=\"C\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>",
+   "grupo": "<path d=\"M2 7c3-2 5 2 8 0M2 13c3-2 5 2 8 0M10 10c3-2 5 2 8 0\" fill=\"none\" stroke=\"C\" stroke-width=\"1.8\" stroke-linecap=\"round\"/>"
+  },
+  "UPS": {
+   "onda": {
+    "n": "Electric wave",
+    "c": "#7DF9FF",
+    "r": 0,
+    "max": 3,
+    "need": [
+     3,
+     3,
+     3
+    ],
+    "d": [
+     "An electric ring zaps 1 creature within 1 square of the loop.",
+     "An electric ring zaps up to 2 creatures within 2 squares of the loop.",
+     "An electric ring zaps up to 3 creatures within 3 squares of the loop."
+    ]
+   },
+   "hielo": {
+    "n": "Cold current",
+    "c": "#CDEFFF",
+    "r": 0,
+    "max": 3,
+    "need": [
+     4,
+     4,
+     4
+    ],
+    "d": [
+     "All creatures freeze for 1.6 s.",
+     "All creatures freeze for 2.2 s.",
+     "All creatures freeze for 2.8 s."
+    ]
+   },
+   "iman": {
+    "n": "Magnetic field",
+    "c": "#FFD9F2",
+    "r": 0,
+    "max": 3,
+    "need": null,
+    "d": [
+     "Always on: every loop pulls in and eats the little fish within 3 squares.",
+     "Always on: every loop pulls in and eats the little fish within 4 squares.",
+     "Always on: every loop pulls in and eats the little fish within 5 squares."
+    ]
+   },
+   "rebote": {
+    "n": "Bank reflex",
+    "c": "#7CFFB2",
+    "r": 1,
+    "max": 3,
+    "need": null,
+    "d": [
+     "About to hit the bank or a corner? You turn by yourself instead of dying. Once per wave.",
+     "About to hit the bank or a corner? You turn by yourself instead of dying. 2 times per wave.",
+     "About to hit the bank or a corner? You turn by yourself instead of dying. 3 times per wave."
+    ]
+   },
+   "escudo": {
+    "n": "Defensive shock",
+    "c": "#FF9A3D",
+    "r": 1,
+    "max": 2,
+    "need": null,
+    "d": [
+     "If a creature touches your head, you electrocute it instead. Once per wave.",
+     "If a creature touches your head, you electrocute it instead. 2 times per wave."
+    ]
+   },
+   "cadena": {
+    "n": "Chain lightning",
+    "c": "#B38CFF",
+    "r": 1,
+    "max": 2,
+    "need": [
+     3,
+     3
+    ],
+    "d": [
+     "Your prey fires a bolt that jumps to the nearest creature (up to 3 squares).",
+     "Your prey fires a bolt that jumps to the 2 nearest creatures (up to 3 squares)."
+    ]
+   },
+   "cerrojo": {
+    "n": "Charged banks",
+    "c": "#FFF27A",
+    "r": 2,
+    "max": 1,
+    "need": null,
+    "d": [
+     "Always on: the banks are electrified and count as your body for closing loops against them."
+    ]
+   },
+   "electro": {
+    "n": "Electroreception",
+    "c": "#9CFFDF",
+    "r": 1,
+    "max": 1,
+    "need": null,
+    "d": [
+     "You sense electric fields: you see submerged or airborne creatures and can catch them anyway."
+    ]
+   },
+   "cola": {
+    "n": "Long tail",
+    "c": "#6FE0FF",
+    "r": 0,
+    "max": 3,
+    "need": null,
+    "d": [
+     "Grow 4 right away, and each tetra makes you 4 longer instead of 3. More tail, bigger loops.",
+     "Grow 4 right away, and each tetra makes you 5 longer instead of 3. More tail, bigger loops.",
+     "Grow 4 right away, and each tetra makes you 6 longer instead of 3. More tail, bigger loops."
+    ]
+   },
+   "aire": {
+    "n": "Gulp of air",
+    "c": "#BFE9FF",
+    "r": 0,
+    "max": 3,
+    "need": null,
+    "d": [
+     "Always on: you hold your breath 20% longer on every wave.",
+     "Always on: you hold your breath 40% longer on every wave.",
+     "Always on: you hold your breath 60% longer on every wave."
+    ]
+   },
+   "sachs": {
+    "n": "Sachs pulse",
+    "c": "#C6F27A",
+    "r": 0,
+    "max": 2,
+    "need": null,
+    "d": [
+     "Your Sachs organ emits weak pulses: creatures within 2 squares of your head swim at half speed.",
+     "Your Sachs organ emits weak pulses: creatures within 3 squares of your head swim at half speed."
+    ]
+   },
+   "sobrecarga": {
+    "n": "Overload",
+    "c": "#FFE14A",
+    "r": 2,
+    "max": 2,
+    "need": [
+     8,
+     6
+    ],
+    "d": [
+     "A storm strikes the 2 creatures nearest your head.",
+     "A storm strikes the 2 creatures nearest your head."
+    ]
+   },
+   "estela": {
+    "n": "Charged wake",
+    "c": "#FFF27A",
+    "r": 1,
+    "max": 3,
+    "need": [
+     3,
+     3,
+     3
+    ],
+    "d": [
+     "The tail you drop when closing the loop stays electrified for 3.5 s and zaps the first creature that touches it.",
+     "The tail you drop when closing the loop stays electrified for 5 s and zaps up to 2 creatures that touch it.",
+     "The tail you drop when closing the loop stays electrified for 6.5 s and zaps up to 3 creatures that touch it."
+    ]
+   },
+   "grupo": {
+    "n": "Pack hunt",
+    "c": "#FF8AD8",
+    "r": 2,
+    "max": 2,
+    "need": [
+     6,
+     6
+    ],
+    "d": [
+     "Like the voltai of the Iriri, you hunt in a pack: a mate electrocutes 1 more creature, wherever it is.",
+     "Like the voltai of the Iriri, you hunt in a pack: a mate electrocutes 2 more creatures, wherever they are."
+    ]
+   }
+  }
+ }
+}
