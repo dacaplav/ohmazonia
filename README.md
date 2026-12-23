@@ -1,6 +1,6 @@
 # Web de Ohmazonia
 
-Web, wiki y política de privacidad de Ohmazonia, en español y en inglés. No contiene el código del juego.
+Web con la wiki dentro y política de privacidad de Ohmazonia, en español y en inglés. No contiene el código del juego.
 
 - `docs/` es la web ya montada. GitHub Pages publica esta carpeta (Settings, Pages, rama principal, `/docs`).
 - `src/textos.js` tiene la historia, los consejos y los datos reales.
